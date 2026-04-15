@@ -1,0 +1,64 @@
+.slider-container {
+  width: 300px;
+  margin: 50px;
+  position: relative;
+}
+
+.slider-track {
+  width: 80%;
+  height: 5px;
+  background: #a8eda8;
+  position: relative;
+}
+
+.slider-thumb {
+  width: 16px;
+  height: 16px;
+  background: green;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+}
+
+.slider-ticks {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.tick {
+  position: absolute;
+  font-family: "Arial", sans-serif;
+  top: 50%;
+  transform: translate(-50%, 30%);
+  width: 1.5px;
+  height: 8px;
+  background: #aaa;
+  border-radius: 1px;
+  cursor: pointer;
+}
+
+.tick.major {
+  height: 8px;
+  background: #aaa;
+}
+
+.tick-label {
+  position: absolute;
+  top: 100%;
+  margin-top: 6px;
+  font-size: 11px;
+  font-weight: bold;
+  color: #505050;
+  user-select: none;
+  left: 50%;
+  transform: translateX(-50%);
+  cursor: pointer;
+}
+
+/*# sourceMappingURL=style.css.map */
